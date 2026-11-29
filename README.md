@@ -2,7 +2,10 @@
 
 A Power BI dashboard identifying which candidates in a 19,000-person talent pool are most likely to be actively job-seeking, and what drives that intent.
 
-![dashboard-preview](Dashboard_Overview.png)
+![change_rate_by_Experience](change_rate_by_Experience.png)
+![change_rate_by_city_employee_type](change_rate_by_city_employee_type.png)
+![change_rate_by_city_development](change_rate_by_city_development.png)
+![change_rate_by_city](change_rate_by_city.png)
 
 ## The 30-Second Pitch
 
