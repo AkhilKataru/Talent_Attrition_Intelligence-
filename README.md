@@ -112,4 +112,4 @@ Talent_Attrition_Intelligence/
 │── change_rate_by_*.png
 ```
 
-Open the `.pbix` in Power BI Desktop to explore the dashboard; screenshots are in `images/`.
+Open the `.pbix` in Power BI Desktop to explore the dashboard.
