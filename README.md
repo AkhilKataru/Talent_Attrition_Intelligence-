@@ -105,17 +105,11 @@ Candidates flagged **high-risk** reported intent to change jobs **54%** of the t
 ```
 Talent_Attrition_Intelligence/
 ├── README.md
-├── dashboard/
-│   └── HR_Analytics_Dashboard.pbix
-├── data/
-│   └── HR_Analytics_file.csv
-├── docs/
-│   └── HR_Analytics_Presentation.pptx
-├── images/
-│   ├── Dashboard_Overview.png
-│   └── change_rate_by_*.png
-└── scripts/
-    └── 01_prepare_powerbi_data.py
+├── HR_Analytics_Dashboard.pbix
+├── HR_Analytics_file.csv
+├── HR_Analytics_Presentation.pptx
+├── Dashboard_Overview.png
+│── change_rate_by_*.png
 ```
 
 Open the `.pbix` in Power BI Desktop to explore the dashboard; screenshots are in `images/`.
