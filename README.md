@@ -2,7 +2,7 @@
 
 A Power BI dashboard identifying which of 19,158 labeled candidates in a data-science training pool report intent to look for a new job, and what is associated with that intent.
 
-![Dashboard overview](images/Dashboard_Overview.png)
+![Dashboard overview](Dashboard_Overview.png)
 
 ## Summary
 
@@ -14,19 +14,19 @@ Built an HR analytics dashboard in Power BI to find which candidates were most l
 
 **Job-change intent by experience**
 
-![Change rate by experience](images/change_rate_by_Experience.png)
+![Change rate by experience](change_rate_by_Experience.png)
 
 **By employer type**
 
-![Change rate by employer type](images/change_rate_by_city_employee_type.png)
+![Change rate by employer type](change_rate_by_city_employee_type.png)
 
 **By city development index**
 
-![Change rate by city development](images/change_rate_by_city_development.png)
+![Change rate by city development](change_rate_by_city_development.png)
 
 **By city**
 
-![Change rate by city](images/change_rate_by_city.png)
+![Change rate by city](change_rate_by_city.png)
 
 ## Business Problem
 
