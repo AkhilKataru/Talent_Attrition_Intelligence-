@@ -52,14 +52,13 @@ Which candidates are most likely to report intent to change jobs, what factors a
 
 ## Approach
 
-1. Connected directly to the Power BI semantic model so every number is traceable to a measure
-2. Profiled every categorical field and computed job-change rate by segment to find real drivers, not guesses
-3. Found and fixed a data-quality defect: `company_size` band "10-49" had been silently auto-converted to the date "Oct-49" upstream, fixed via an added, auditable column rather than overwriting the source
-4. Tested 4 specific hypotheses against outcome data (see below) instead of charting everything
-5. Built a governed DAX measure layer (started at ~22 measures across 4 folders, trimmed to 7 final measures actually used in visuals)
-6. Built a composite 0-100 Flight Risk Score from the strongest observed drivers and compared stated intent across score bands
-7. Excluded 2,129 unlabeled rows at the **measure level** (not row deletion), since Power BI's Query Editor kept reverting row-level deletes on refresh
-8. Designed a one-page dashboard: 5 KPI cards + 6 visuals, each mapped to a specific business question
+1. Built every dashboard number from DAX measures, so each KPI is traceable and consistent across visuals
+2. Profiled every categorical field and computed job-change rate by segment to find the real drivers
+3. Found and fixed a data-quality defect: company_size "10-49" had been auto-converted to the date "Oct-49" upstream; fixed with an added column, leaving the source untouched
+4. Tested 4 specific hypotheses against outcome data instead of charting everything (see below)
+5. Built a 0–100 Flight Risk Score from 4 drivers (City, Experience, Education, CompanySize) and compared stated intent across risk tiers
+6. Excluded 2,129 unlabeled rows from all intent metrics using a base-measure filter (rows kept in the model)
+7. Designed a one-page dashboard: 5 KPI cards + 6 visuals, each answering a specific business question
 
 ## Data Cleaning Decisions
 
